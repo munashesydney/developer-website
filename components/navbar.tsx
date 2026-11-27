@@ -46,7 +46,7 @@ const Navbar = () => {
               <Zap className="w-5 h-5 text-white" />
             </div>
             <span className="font-bold text-xl text-gray-900 dark:text-white">
-              Munashe.AI
+              Munashe
             </span>
           </div>
 

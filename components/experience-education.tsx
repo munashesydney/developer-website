@@ -7,6 +7,12 @@ const ExperienceEducation = () => {
   const experiences = [
     {
       title: "Software Developer",
+      company: "Accuro (formerly QHR Technologies)",
+      date: "Jan 2026 - Present",
+      description: "Building and maintaining software features across the product stack, collaborating with cross-functional teams to deliver reliable, scalable solutions for healthcare."
+    },
+    {
+      title: "Software Developer",
       company: "Data Speckle",
       date: "Jan 2025 - Jul 2025",
       description: "Developed and maintained software applications, collaborated with cross-functional teams, and contributed to innovative solutions in data analytics and visualization."
@@ -14,7 +20,7 @@ const ExperienceEducation = () => {
     {
       title: "Guest Service Expert",
       company: "Prestige Beach House Hotel, Kelowna",
-      date: "Oct 2024 - Ongoing",
+      date: "Oct 2024 - Jan 2026",
       description: "Strengthened communication and collaboration skills by coordinating with teams to ensure smooth operations."
     },
     {

@@ -6,7 +6,7 @@ import { Briefcase, GraduationCap, MapPin, Calendar } from 'lucide-react'
 const ExperienceEducation = () => {
   const experiences = [
     {
-      title: "Software Developer",
+      title: "Junior Software Developer",
       company: "Accuro (formerly QHR Technologies)",
       date: "Jan 2026 - Present",
       description: "Building and maintaining software features across the product stack, collaborating with cross-functional teams to deliver reliable, scalable solutions for healthcare."

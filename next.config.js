@@ -1,9 +1,7 @@
-/** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Fully static export: `next build` writes a self-contained site to ./out,
+  // which the Dockerfile copies into nginx (no Node runtime at runtime).
   output: 'export',
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   images: { unoptimized: true },
 };
 

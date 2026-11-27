@@ -1,0 +1,8 @@
+# Local preview. `ports: "3000"` (no host port) is exactly what Coolify does
+# when you set a port's host side to "Random": a random host port is mapped
+# to the container port. Inspect it with `docker compose port web 3000`.
+services:
+  web:
+    build: .
+    ports:
+      - "3000"

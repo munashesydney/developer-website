@@ -6,16 +6,10 @@ import { useTheme } from "next-themes"
 
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme()
-  const [mounted, setMounted] = React.useState(false)
 
-  React.useEffect(() => {
-    setMounted(true)
-  }, [])
-
-  if (!mounted) {
-    return null
-  }
-
+  // No mounted-guard needed: which icon shows is decided purely by the `.dark`
+  // class via the CSS variants below, and `theme` is only read on click. So the
+  // button can render on the server without any hydration mismatch.
   return (
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}

@@ -1,7 +1,8 @@
 "use client"
 
 import React from 'react'
-import { Github, ExternalLink, Star, GitBranch, Code, Globe } from 'lucide-react'
+import { ExternalLink, Star, GitBranch, Code, Globe } from 'lucide-react'
+import { Github } from '@/components/brand-icons'
 
 const OpenSource = () => {
   const openSourceProjects = [
@@ -156,7 +157,7 @@ const OpenSource = () => {
               Contribute to Open Source
             </h3>
             <p className="text-gray-600 dark:text-gray-300 mb-6 max-w-2xl mx-auto">
-              These projects are open for contributions! Whether you're a developer, designer, or just passionate about technology, 
+              These projects are open for contributions! Whether you&apos;re a developer, designer, or just passionate about technology, 
               your contributions help make these tools better for everyone.
             </p>
             <a

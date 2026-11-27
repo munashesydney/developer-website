@@ -109,7 +109,7 @@ const MobileApps = () => {
             </div>
             
             <p className="text-gray-600 dark:text-gray-300 mb-6">
-              To download AI Knowledge Desk on iOS, please open the App Store and search for <strong>'AI KNOWLEDGE DESK'</strong>.
+              To download AI Knowledge Desk on iOS, please open the App Store and search for <strong>&apos;AI KNOWLEDGE DESK&apos;</strong>.
             </p>
             
             <div className="flex space-x-3">

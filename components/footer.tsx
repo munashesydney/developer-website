@@ -1,7 +1,8 @@
 "use client"
 
 import React from 'react'
-import { Mail, MapPin, Phone, Github, Linkedin, ExternalLink, Heart } from 'lucide-react'
+import { Mail, MapPin, Phone, ExternalLink, Heart } from 'lucide-react'
+import { Github, Linkedin } from '@/components/brand-icons'
 
 const Footer = () => {
   const currentYear = new Date().getFullYear()

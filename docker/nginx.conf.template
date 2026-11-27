@@ -37,6 +37,12 @@ server {
         try_files $uri $uri.html $uri/ =404;
     }
 
+    # A resume is the one file that must never be served stale: a recruiter who
+    # opened the old version an hour ago should get the new one on refresh.
+    location = /resume.pdf {
+        add_header Cache-Control "no-cache" always;
+    }
+
     location = /healthz {
         access_log off;
         default_type text/plain;
